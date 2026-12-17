@@ -12,6 +12,13 @@ body {
     color: #000000;
 }
 
+img{
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 20px;
+    margin-top: 20px;
+}
 h1, p { text-align: center;
  font-family: "bungee tint"
  }
@@ -39,7 +46,7 @@ h1, p { text-align: center;
 section {
     background: white;
     padding: 1rem 1.5rem;
-    margin: 1rem 0;
+    margin: 2rem 0;
     border-radius: 8px;
     box-shadow: 0 1px 4px rgba(0,0,0,0.1);
 }
