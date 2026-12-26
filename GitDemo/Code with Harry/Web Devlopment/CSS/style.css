@@ -1,57 +1,13 @@
-body{
-    margin: 0px;
-
-a:link{
-    color: black;
-}
-a:hover{
-    color: blue
-};
-img{
-    display: block;
-    margin-left: auto;
-    margin-right: auto;
-    margin-bottom: 20px
-    ;
-}
-button:hover{
-    background-color: red
-}
-#box1{
-    border: 5px solid;
-    width: 250px;
+.navbar{
     height: 250px;
-    font-size: 22px;
-    background: red;
-    
-}
-#box2{
-    border: 5px solid;
-    width: 250px;
-    height: 250px;
-    font-size: 22px;
-    background: yellow;
-    ;
-}
-#box3{
-    border: 5px solid;
-    width: 250px;
-    height: 250px;
-    font-size: 22px;
-    background: blue;
-    
-}
-#box4{
-    border: 5px solid;
-    width: 250px;
-    height: 250px;
-    font-size: 22px;
-    background: green;
-}
-#box1,
-#box2,
-#box3,
-#box4 {
-    margin-bottom: 10px;
-    float: none;
+    width: 500px;
+    border-width: 2px;
+    border-color: black;
+    border-style: dotted;
+    background-color: #131921;
+    background-image: url("amazon_logo.png");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: contain;
+   
 }
