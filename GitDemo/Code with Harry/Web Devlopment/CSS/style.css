@@ -1,18 +1,15 @@
-.navbar{
-    height: 50px;
-    width: 1000px;
-    background-color: #12445b;
-    display:flex;
+*{
+    padding: 0px;
+    margin: 0px;
+    color: white;
+}
 
-.amazon{
-    height: 2px;
-    width: 2px;
-    padding-left: 5px;
-    color: orange;
+
+#navbar{
+    height: 60px;
+    background-color: black;
 }
-.account{
-    text-align: center;
-}
-.mycart{
-    text-align: center;
+
+button{
+    background-color: orange;
 }
