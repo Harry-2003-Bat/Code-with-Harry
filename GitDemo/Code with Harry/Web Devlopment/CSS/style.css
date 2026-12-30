@@ -4,10 +4,10 @@
     color: white;
 }
 
-
 #navbar{
     height: 60px;
     background-color: black;
+    font-size: 25px;
 }
 
 button{
